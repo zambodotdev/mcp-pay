@@ -191,7 +191,7 @@ const req = createPaymentRequest({ usdc: 0.005, wallet: '0x...' });
 - [x402-base-verify](https://github.com/zambodotdev/x402-base-verify), standalone USDC verification
 - [mcp-shield](https://github.com/zambodotdev/mcp-shield), security middleware for MCP servers
 - [agent-ledger](https://github.com/zambodotdev/agent-ledger), track every agent call and cost
-- [zambo.dev MCP server](https://zambo.dev), 28 live tools using mcp-pay in production
+- [zambo.dev MCP server](https://zambo.dev), 153 tools using mcp-pay in production
 
 ---
 
