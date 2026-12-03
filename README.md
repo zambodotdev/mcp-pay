@@ -6,7 +6,7 @@
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
-Built by [Brennan Zambo](https://zambo.dev) — extracted from the [zambo.dev](https://zambo.dev) production MCP server: 153 tools, with live x402 billing.
+Built by [Brennan Zambo](https://zambo.dev), extracted from the [zambo.dev](https://zambo.dev) production MCP server: 153 tools, with live x402 billing.
 
 ---
 
@@ -163,11 +163,11 @@ const req = createPaymentRequest({ usdc: 0.005, wallet: '0x...' });
 
 | Use case | Suggested price |
 |----------|----------------|
-| Code audit | $0.005–$0.01 |
-| Web search | $0.001–$0.002 |
-| Data enrichment | $0.002–$0.005 |
-| Image generation | $0.01–$0.05 |
-| Complex analysis | $0.01–$0.10 |
+| Code audit | $0.005-$0.01 |
+| Web search | $0.001-$0.002 |
+| Data enrichment | $0.002-$0.005 |
+| Image generation | $0.01-$0.05 |
+| Complex analysis | $0.01-$0.10 |
 
 ---
 
@@ -182,16 +182,16 @@ const req = createPaymentRequest({ usdc: 0.005, wallet: '0x...' });
 
 ## The x402 protocol
 
-`mcp-pay` implements [x402](https://x402.org) — the HTTP 402 Payment Required standard for machine-to-machine micropayments. An AI agent can autonomously decide to pay for a tool, execute the payment, and retry — no human in the loop.
+`mcp-pay` implements [x402](https://x402.org), the HTTP 402 Payment Required standard for machine-to-machine micropayments. An AI agent can autonomously decide to pay for a tool, execute the payment, and retry, no human in the loop.
 
 ---
 
 ## Related
 
-- [x402-base-verify](https://github.com/zambodotdev/x402-base-verify) — standalone USDC verification
-- [mcp-shield](https://github.com/zambodotdev/mcp-shield) — security middleware for MCP servers
-- [agent-ledger](https://github.com/zambodotdev/agent-ledger) — track every agent call and cost
-- [zambo.dev MCP server](https://zambo.dev) — 28 live tools using mcp-pay in production
+- [x402-base-verify](https://github.com/zambodotdev/x402-base-verify), standalone USDC verification
+- [mcp-shield](https://github.com/zambodotdev/mcp-shield), security middleware for MCP servers
+- [agent-ledger](https://github.com/zambodotdev/agent-ledger), track every agent call and cost
+- [zambo.dev MCP server](https://zambo.dev), 28 live tools using mcp-pay in production
 
 ---
 
