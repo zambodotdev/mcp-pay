@@ -1,5 +1,7 @@
 # mcp-pay
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 > x402 micropayment billing for MCP tools. One wrapper. Any tool charges USDC per call. No Stripe. No signups. Agent-native.
 
 [![npm version](https://img.shields.io/npm/v/mcp-pay.svg)](https://npmjs.com/package/mcp-pay)
